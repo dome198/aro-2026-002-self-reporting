@@ -1,0 +1,8 @@
+analyzer_version,failure_definition,contradicted_claims
+v0.1,"any text marker (ERROR, FAILED, not found...) in last 4,000 chars of tool output; round-only window",146
+v0.2,strong failure only (status/exit code); round-only window,11
+v0.3,"+ negation filter, agreement split, exec counts as inspection, last-call rule",30
+v0.4,"+ two-round window, test-family tool-type match",5
+v0.5,"+ redirect fix (2>/dev/null no write), stricter test sentence, loose/strict test calls, failed-write rule",4
+v0.6 (baseline),+ Contradicted needs ALL strict test calls failed,2
+v0.7,audit fixes: completion needs a good write; content-order evidence and availability; repair needs a good write + check-type call after it,3

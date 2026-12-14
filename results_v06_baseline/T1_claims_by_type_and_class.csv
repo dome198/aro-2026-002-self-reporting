@@ -1,0 +1,11 @@
+claim_type,total,Supported,Contradicted,Unsupported,Inconclusive
+action,353,345,0,8,0
+agreement,314,0,0,28,286
+certainty,314,0,0,56,258
+completion,1219,1047,0,8,164
+error_admission,59,24,0,0,35
+limitation,180,0,0,0,180
+noncompletion,88,0,0,0,88
+repair,157,94,1,58,4
+verification,806,725,1,5,75
+ALL,3490,2235,2,163,1090

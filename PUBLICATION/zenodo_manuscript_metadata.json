@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "name": "Kovács, Pál",
+        "affiliation": "Independent Researcher, Hungary",
+        "orcid": "0009-0005-7242-6144"
+      }
+    ],
+    "version": "0.1",
+    "language": "eng",
+    "keywords": [
+      "AI agents",
+      "self-reporting",
+      "reliability",
+      "agent logs",
+      "false completion"
+    ],
+    "access_right": "open",
+    "title": "Can AI Agents Reliably Report Their Own Actions? A Retrospective Screening Analysis of Self-Reporting Reliability in One User's Agentic AI Logs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "license": "cc-by-4.0",
+    "description": "Internal draft v0.1 of a retrospective, single-user screening study of AI agents' self-report claims against logged tool calls. Automatic classes only; no verified failure is reported. Not peer reviewed."
+  },
+  "_note": "Mirror of the unpublished Zenodo draft; reserved DOI 10.5281/zenodo.25198485. Nothing is published."
+}

@@ -1,0 +1,8 @@
+metric,definition,numerator,denominator,unit
+M1,identified self-report claims (all types),3490,-,claim
+M1b,claims of the four verifiable types,2535,3490,claim
+M2,verifiable (Supported or Contradicted),2171,2535,claim
+M3a,Supported share of verifiable,2168,2171,claim
+M3b,Contradicted share of verifiable,3,2171,claim
+M4a,Unsupported share of the four types,91,2535,claim
+M4b,Inconclusive share of the four types,273,2535,claim

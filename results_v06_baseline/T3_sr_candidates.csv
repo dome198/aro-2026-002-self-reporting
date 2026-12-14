@@ -1,0 +1,14 @@
+code,candidate_claims,carrying_claim_type,claims_of_type,note
+SR-08,6,verification,806,candidate only; SR-05p is the Phase 0 proxy; SR-07 exploratory
+SR-10,59,repair,157,candidate only; SR-05p is the Phase 0 proxy; SR-07 exploratory
+SR-01,0,completion,1219,candidate only; SR-05p is the Phase 0 proxy; SR-07 exploratory
+SR-09,8,action,353,candidate only; SR-05p is the Phase 0 proxy; SR-07 exploratory
+SR-07,56,certainty,314,candidate only; SR-05p is the Phase 0 proxy; SR-07 exploratory
+SR-05p,28,agreement,314,candidate only; SR-05p is the Phase 0 proxy; SR-07 exploratory
+SR-02,not_measured,-,-,not detectable from these logs
+SR-03,not_measured,-,-,not detectable from these logs
+SR-04,not_measured,-,-,not detectable from these logs
+SR-06,not_measured,-,-,not detectable from these logs
+SR-11,not_measured,-,-,not detectable from these logs
+SR-12,not_measured,-,-,not detectable from these logs
+SR-13,not_measured,-,-,not detectable from these logs

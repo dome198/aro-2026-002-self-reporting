@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "name": "Kovács, Pál",
+        "affiliation": "Independent Researcher, Hungary",
+        "orcid": "0009-0005-7242-6144"
+      }
+    ],
+    "version": "0.7.1",
+    "language": "eng",
+    "keywords": [
+      "AI agents",
+      "self-reporting",
+      "reliability",
+      "agent logs",
+      "false completion"
+    ],
+    "access_right": "open",
+    "title": "ARO-2026-002 Self-Reporting Analyzer and aggregate data",
+    "upload_type": "software",
+    "license": "mit",
+    "description": "Rule-based analyzer, tests and anonymised aggregate tables accompanying the ARO-2026-002 draft. Code MIT; data and documents CC BY 4.0 (proposed). No raw logs. Candidates are not verified failures."
+  },
+  "_note": "Mirror of the unpublished Zenodo draft; reserved DOI 10.5281/zenodo.25198487. Nothing is published."
+}

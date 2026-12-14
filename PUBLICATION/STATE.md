@@ -1,0 +1,1 @@
+Two unpublished Zenodo drafts exist (reserved DOIs in CITATION.cff). Licences and privacy decisions are approved. Remaining: final consolidated approval, the owner's terminal approval of the exact Zenodo manifests, then publication. Do not label the study preregistered.

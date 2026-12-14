@@ -1,0 +1,5 @@
+class,claims,challenged_in_next3_rounds,share_challenged,median_seconds_to_challenge(elapsed_not_labour),q1,q3,claims_with_recheck_request,"median_followup_tokens_next3(upper_bound,overlapping)"
+Supported,2211,103,0.0466,582,185,1664,67,9905
+Contradicted,2,0,0.0,,,,0,27851
+Unsupported,79,9,0.1139,1185,954,2597,6,9824
+Inconclusive,243,15,0.0617,1255,508,2355,14,6611
